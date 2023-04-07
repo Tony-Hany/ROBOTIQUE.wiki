@@ -2,4 +2,4 @@
 ## Table of contents:
 - [Makefile](https://github.com/Tony-Hany/ROBOTIQUE/wiki/Makefile)
 - [Settings](https://github.com/Tony-Hany/ROBOTIQUE/wiki/Settings)
-- [Tasks]()
+- [Tasks](https://github.com/Tony-Hany/ROBOTIQUE/wiki/Tasks)
