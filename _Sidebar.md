@@ -1,4 +1,4 @@
 # Table of contents:
-- ## Makefile
-- ## Settings
-- ## Tasks
+1) ## Makefile
+2) ## Settings
+3) ## Tasks
