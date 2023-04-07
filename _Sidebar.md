@@ -1,4 +1,4 @@
 # Table of contents:
-## [Makefile]()
+## [Makefile]([Makefile|Project, sources and paths section:])
 ## [Settings]()
 ## [Tasks]()
