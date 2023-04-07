@@ -1,4 +1,4 @@
 # Table of contents:
-## [Makefile]([Makefile|Project, sources and paths section:])
+## [Makefile](https://github.com/Tony-Hany/ROBOTIQUE/wiki/Makefile)
 ## [Settings]()
 ## [Tasks]()
