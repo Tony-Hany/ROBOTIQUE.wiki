@@ -40,6 +40,19 @@ The #ifdef __cplusplus and #endif directives are used to declare the header file
 
 Using the above syntax will help programmers when using the functions as will have an easy explanation on why and how to use them.
 
+# Important Lists
+We should also mention that the header files is where a programmer should create his/her enumeration types. This can be done as follows:
 
+>### Code Template
+>Function declarations in header files typically include the following information:
+> ```c
+>typedef enum {
+>    Option1,
+>    Option2,
+>    Option3,
+>    Option4,
+>} type_name;
+
+This can be very usefull if you want the programmer to pass a ```type_name``` to the function, so basically a Option1,2,3 or 4.
 
 
